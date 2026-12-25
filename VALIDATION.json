@@ -1,7 +1,7 @@
 {
   "review_version": "V2",
   "main_skill_version": "0.11.2",
-  "skill_count": 17,
+  "skill_count": 16,
   "skill_structure_validated": [
     "character-location-prop-bible",
     "model-adaptation",
@@ -18,9 +18,9 @@
     "short-drama-write",
     "short-film-development",
     "style-cinematography-director",
-    "tori-business-reasoning",
-    "tori-business-suite"
+    "tori-business-reasoning"
   ],
+  "bundle_relative_file_links_checked": 377,
   "storyboard_module_files_verified": 15,
   "third_party_files_byte_identical_to_v1": 242,
   "third_party_license_count": 14,
@@ -36,20 +36,5 @@
     "five_text_trials": "single_writer_not_independent_business_validation",
     "private_sources": "excluded",
     "original_film_modules": "unchanged"
-  },
-  "prior_snapshot_relative_file_links_checked": 377,
-  "tori_business_suite": {
-    "version": "0.1.0",
-    "modules": 7,
-    "packaged_files": 11,
-    "format": "One entry point, seven rule-based references and one future integration contract",
-    "checked": [
-      "skill validator",
-      "isolated ZIP extraction and byte comparison",
-      "package-local references",
-      "previous skill files unchanged"
-    ],
-    "model_or_data_integration": false,
-    "production_outcomes_verified": false
   }
 }

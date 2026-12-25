@@ -1,26 +1,19 @@
-# 制作人班影视合集与 Tori 商业与制片助手
+# 制作人班skill 影视合集与商业推演 Skill
 
-## 商业与制片
+2026-12-25 新增[商业思维与战略推演 0.1.0](skills/tori-business-reasoning/README.md)，可独立下载使用。原 2026-11-14 影视审阅版 V2 包含制作人班总控 0.11.2 与 14 个专业影视模块，原内容保留。仓库现共 16 个 Skill。
 
-**[下载 Tori 七模块完整包 0.1.0](https://github.com/palatevision/short-film-workflow/releases/download/tori-business-suite-v0.1.0/tori-business-suite-v0.1.0.zip)**　·　[同事使用指南](skills/tori-business-suite/README.md)　·　[版本说明](https://github.com/palatevision/short-film-workflow/releases/tag/tori-business-suite-v0.1.0)
+[下载商业推演独立 ZIP](https://github.com/palatevision/short-film-workflow/releases/download/tori-business-reasoning-v0.1.0/tori-business-reasoning-v0.1.0.zip) · [查看使用说明](skills/tori-business-reasoning/README.md)。
 
-一份 Skill 包含商业推演、商务会谈、匹配与合作、卡点诊断、生产试点、工作交接和中文商业文案。解压后用 AI 助手打开整个 `tori-business-suite` 文件夹，先读其中的 `SKILL.md`。匹配和卡点使用文字规则，未连接内部系统。
-
-仅需战略讨论时也可以使用[商业推演独立版](skills/tori-business-reasoning/README.md)或[下载单项 ZIP](https://github.com/palatevision/short-film-workflow/releases/download/tori-business-reasoning-v0.1.0/tori-business-reasoning-v0.1.0.zip)。七模块包已包含推演方法，可单独使用。
-
-## 影视合集
-
-原 2026-11-14 影视审阅版 V2 包含制作人班总控 0.11.2 与 14 个专业影视模块。以下步骤适用于整个仓库的 ZIP。
+## 解压后开始
 
 1. 解压整个 ZIP，保留原目录结构。包内 `skills/` 下每个模块都有独立的 `SKILL.md` 和随附资源。
 2. 将解压目录交给助手，并让它先读本页与[制作人班总控](skills/producer-class-skill/SKILL.md)。例如说「请读这个目录的 README 和制作人班总控，再按其中的分镜模块帮我拆分镜。」
 3. 做分镜时打开[短剧分镜](skills/short-drama-storyboard/SKILL.md)。总控也可直接读到这个同层模块。若要长期安装到支持目录型 Skill 的工具，请按该工具的安装方式放入整份模块目录，包括 `references/` 等随附资源。
 
-仓库共有 17 个可独立使用的 Skill 目录，见下表，技术检查见[审阅指引](REVIEW_GUIDE.md)。
+其他模块见下表，技术检查见[审阅指引](REVIEW_GUIDE.md)。
 
 | Skill | 主要交付 |
 | --- | --- |
-| [tori-business-suite](skills/tori-business-suite/SKILL.md) | Tori 商业与制片助手，七种能力共用一个入口 |
 | [tori-business-reasoning](skills/tori-business-reasoning/SKILL.md) | 商业判断、交易逻辑、战略路径、反向挑战与验证 |
 | [producer-class-skill](skills/producer-class-skill/SKILL.md) | 当前阶段总控、摄影/声音、提示词与课程方法 |
 | [short-film-development](skills/short-film-development/SKILL.md) | 短片点子、人物/冲突、简介和结构 |
