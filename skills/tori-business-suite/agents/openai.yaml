@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tori 商业与制片助手"
+  short_description: "判断商业机会、准备会谈、寻找搭档、排查卡点，完成试点设计、交接和文案"
+  default_prompt: "请用 $tori-business-suite 判断这批道具样品能否直接量产，指出最值得先验证的一点。"

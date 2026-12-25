@@ -3,7 +3,7 @@
   "review_version": "V2",
   "main_skill_version": "0.11.2",
   "created_date": "2026-11-14",
-  "skill_count": 16,
+  "skill_count": 17,
   "source_layout": "skills/<module>/SKILL.md with references, assets, scripts and metadata as supplied",
   "third_party_sources": [
     {
@@ -18,11 +18,11 @@
     }
   ],
   "files_sha256": {
-    "AGENTS.md": "6e9c8d9e31f81ec48b6a21b74b8b5d73b1e30aad74975d35468e0da97a9b70cf",
-    "README.md": "c3551ebba2e5713aa0dda2f224c21fc943b68ba4572b74c32859a8a383e82aa1",
+    "AGENTS.md": "14cdbbe73f190077db101164f797d3df131cd076f6be2906131302e4538b59ee",
+    "README.md": "5012ed88afbc86ad3b1a06ee7fb0c6e30031881ba1d897cd96ab643c5b84ef71",
     "REVIEW_GUIDE.md": "1d0f80f410e867ffdee4f64f96ab04a8e3eac27f3d02450c4630e02065d04cbb",
     "THIRD_PARTY_NOTICES.md": "5942748988808e67926b0fda468b06946ab7a52155d6d1883fde014055fda693",
-    "VALIDATION.json": "46f39aea18d16be9d818637a94cc4d3e3881c3dc47fe7ab0ee1e3576c49d5b7c",
+    "VALIDATION.json": "4fb589f7f727af3738ebb84edae22ddb3e7740e048999d8b1a730e7ef8831069",
     "skills/character-location-prop-bible/SKILL.md": "3aa7722fc49475551f92f93565148596c54d8c6a65f317baad3299fd64110201",
     "skills/character-location-prop-bible/UPSTREAM_LICENSE.txt": "5c609a7d9174ac54756c1cf35d486920618adb9a0a9ee8688121ea9a0d80ee70",
     "skills/character-location-prop-bible/checklists/continuity_checklist.md": "5366c8bf03312657ce910e26f16bd4b3a7c9b56c0144c94067c078889825ff6f",
@@ -295,6 +295,17 @@
     "skills/tori-business-reasoning/SKILL.md": "952a33c13bdfd54ffb139e472543ac2e4e262c4931f3e54493a9cef46b406ef9",
     "skills/tori-business-reasoning/references/decision-boundaries.md": "083618c743b58357b55b9c08d2f2fee84cf875cbf5d96cc7a989bbea547e1039",
     "skills/tori-business-reasoning/references/trial-results.md": "a8dbdc59ee4cf941c8fb2eff95d8f7e244a14e9d49b2a3b7637a2c6afc38b50b",
+    "skills/tori-business-suite/README.md": "59a09dcc059260576675e403717827b498fcedfbd2744d00d7306a0ca1d7f667",
+    "skills/tori-business-suite/SKILL.md": "81ac42a34a51acacde610c91bff0c50059b686adbca57b25259fde60a766f1ac",
+    "skills/tori-business-suite/agents/openai.yaml": "b25bdc5e31dd3743fcd9b9c9d53082b9f10d2f0cce11e7b6a28c7be5a192ef6c",
+    "skills/tori-business-suite/references/blockers.md": "84f2591e89f92eeb90abf2ec50845eb818ca53eea25771d910a8cd57c0ce18c2",
+    "skills/tori-business-suite/references/conversation.md": "62f73d1050e300debac5962c2d96974e6f8e50bc42911a5aafb42b42dc777484",
+    "skills/tori-business-suite/references/copy.md": "92722c30b314ca37e83329a4ff4f5684809d6d68cd0963833375c77a329619c5",
+    "skills/tori-business-suite/references/handoff.md": "b53c5dc8c74a73880078a04af7e75df1d6b56512ad6531759cf55316b7e36864",
+    "skills/tori-business-suite/references/integration.md": "661616a1e944ad49a4b57cd2aa1f09367decb7bfa3519801f7e2efa7a42efab9",
+    "skills/tori-business-suite/references/matching.md": "3432ad385f753e465790acb2f3f6663033b7bd798055cf221ae2dbfa632690e2",
+    "skills/tori-business-suite/references/pilot.md": "67acd9aa71e4e57e270e56fb9c718872fcb96cf4af4eaa897407730e31f32297",
+    "skills/tori-business-suite/references/strategy.md": "97fc2d030d8622df5a0fa100909da6e78524dcc8c436414536e3a0d3cfad3d32",
     "tools/check_bundle.py": "6026b0ab245ebcd9b7e714d8f4e44753f0e47d02a7872f0536572e4777f9bb98"
   },
   "manifest_self_hash_excluded": true,
@@ -302,5 +313,11 @@
     "name": "tori-business-reasoning",
     "version": "0.1.0",
     "date": "2026-12-25"
+  },
+  "suite": {
+    "name": "tori-business-suite",
+    "version": "0.1.0",
+    "date": "2026-12-25",
+    "components": 7
   }
 }
