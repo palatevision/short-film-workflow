@@ -3,7 +3,7 @@
   "review_version": "V2",
   "main_skill_version": "0.11.2",
   "created_date": "2026-11-14",
-  "skill_count": 15,
+  "skill_count": 16,
   "source_layout": "skills/<module>/SKILL.md with references, assets, scripts and metadata as supplied",
   "third_party_sources": [
     {
@@ -18,11 +18,11 @@
     }
   ],
   "files_sha256": {
-    "AGENTS.md": "3f0a275ce5f16afb20768b388641f90f1300064bc0eec24b8b05d1eb3290de3d",
-    "README.md": "3bf4d63c67a54d5586b5297bf55bc9af7b4fa21d768c8bffdc571bed8edb2672",
+    "AGENTS.md": "6e9c8d9e31f81ec48b6a21b74b8b5d73b1e30aad74975d35468e0da97a9b70cf",
+    "README.md": "c3551ebba2e5713aa0dda2f224c21fc943b68ba4572b74c32859a8a383e82aa1",
     "REVIEW_GUIDE.md": "1d0f80f410e867ffdee4f64f96ab04a8e3eac27f3d02450c4630e02065d04cbb",
     "THIRD_PARTY_NOTICES.md": "5942748988808e67926b0fda468b06946ab7a52155d6d1883fde014055fda693",
-    "VALIDATION.json": "74311da3a110ad4d2aeb8d92526e294e74b01f738bbeff66837767a1799d567c",
+    "VALIDATION.json": "46f39aea18d16be9d818637a94cc4d3e3881c3dc47fe7ab0ee1e3576c49d5b7c",
     "skills/character-location-prop-bible/SKILL.md": "3aa7722fc49475551f92f93565148596c54d8c6a65f317baad3299fd64110201",
     "skills/character-location-prop-bible/UPSTREAM_LICENSE.txt": "5c609a7d9174ac54756c1cf35d486920618adb9a0a9ee8688121ea9a0d80ee70",
     "skills/character-location-prop-bible/checklists/continuity_checklist.md": "5366c8bf03312657ce910e26f16bd4b3a7c9b56c0144c94067c078889825ff6f",
@@ -291,7 +291,16 @@
     "skills/style-cinematography-director/references/lighting_and_photorealism.md": "5cf854b7714429fb21ff854134833d5ddd58db3c43d4f4130354d4cf548f9fa7",
     "skills/style-cinematography-director/templates/visual_style_bible.md": "d0f58b11851427418116937c1acbf013dbb22647b07b96f04d937216b7a755ce",
     "skills/style-cinematography-director/tests/style_translation_tests.md": "2270982e9c7db70dfe84825fe77c32001736edcce5fde205d2dcd1a84cc8def3",
+    "skills/tori-business-reasoning/README.md": "b2df41b9ce5749a7c5526991b5dd7e8f630275e063c9f3b2d3b5dce2ea9cccf6",
+    "skills/tori-business-reasoning/SKILL.md": "952a33c13bdfd54ffb139e472543ac2e4e262c4931f3e54493a9cef46b406ef9",
+    "skills/tori-business-reasoning/references/decision-boundaries.md": "083618c743b58357b55b9c08d2f2fee84cf875cbf5d96cc7a989bbea547e1039",
+    "skills/tori-business-reasoning/references/trial-results.md": "a8dbdc59ee4cf941c8fb2eff95d8f7e244a14e9d49b2a3b7637a2c6afc38b50b",
     "tools/check_bundle.py": "6026b0ab245ebcd9b7e714d8f4e44753f0e47d02a7872f0536572e4777f9bb98"
   },
-  "manifest_self_hash_excluded": true
+  "manifest_self_hash_excluded": true,
+  "extension": {
+    "name": "tori-business-reasoning",
+    "version": "0.1.0",
+    "date": "2026-12-25"
+  }
 }

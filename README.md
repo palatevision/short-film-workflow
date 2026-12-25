@@ -1,6 +1,8 @@
-# 制作人班skill 影视合集｜审阅版 V2
+# 制作人班skill 影视合集与商业推演 Skill
 
-2026-11-14。包含制作人班总控 0.11.2 与 14 个专业影视模块，共 15 个 Skill。
+2026-12-25 新增[商业思维与战略推演 0.1.0](skills/tori-business-reasoning/README.md)，可独立下载使用。原 2026-11-14 影视审阅版 V2 包含制作人班总控 0.11.2 与 14 个专业影视模块，原内容保留。仓库现共 16 个 Skill。
+
+[下载商业推演独立 ZIP](https://github.com/palatevision/short-film-workflow/releases/download/tori-business-reasoning-v0.1.0/tori-business-reasoning-v0.1.0.zip) · [查看使用说明](skills/tori-business-reasoning/README.md)。
 
 ## 解压后开始
 
@@ -12,6 +14,7 @@
 
 | Skill | 主要交付 |
 | --- | --- |
+| [tori-business-reasoning](skills/tori-business-reasoning/SKILL.md) | 商业判断、交易逻辑、战略路径、反向挑战与验证 |
 | [producer-class-skill](skills/producer-class-skill/SKILL.md) | 当前阶段总控、摄影/声音、提示词与课程方法 |
 | [short-film-development](skills/short-film-development/SKILL.md) | 短片点子、人物/冲突、简介和结构 |
 | [screenplay-and-scene-writing](skills/screenplay-and-scene-writing/SKILL.md) | 场次、对白、动作和节奏 |
